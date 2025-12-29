@@ -1,4 +1,0 @@
-// ToDo
-export enum LicenceType {
-  
-}
